@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>RANKLY · 榜单速览</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%230f2b4d'/><text x='16' y='24' font-size='20' text-anchor='middle' fill='%23ff8c42' font-family='monospace'>≡</text></svg>">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="board">
+  <header><div class="brand"><span class="bars"><i></i><i></i><i></i></span>RANKLY</div><p>把你的清单变成一张榜单</p></header>
+  <div class="editor">
+    <input type="text" id="title" value="2026 年度最佳" placeholder="榜单标题">
+    <div class="entry"><input type="text" id="itemInput" placeholder="输入项目名称，回车添加"><button id="add">添加</button></div>
+  </div>
+  <div class="list" id="list"></div>
+  <div class="foot"><button id="reset">重置示例</button><button id="copy">复制榜单</button></div>
+</div>
+<script src="app.js"></script>
+</body>
+</html>
