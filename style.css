@@ -1,0 +1,30 @@
+/* RANKLY · 橙+深蓝 · 榜单列表 */
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#0f2b4d;color:#fff;font-family:-apple-system,"Segoe UI","PingFang SC",sans-serif;min-height:100vh}
+.board{max-width:640px;margin:0 auto;padding:46px 24px 70px}
+header{margin-bottom:32px}
+.brand{font-family:ui-monospace,monospace;font-size:28px;font-weight:800;letter-spacing:5px;color:#ff8c42;display:flex;align-items:center;gap:12px}
+.bars{display:flex;flex-direction:column;gap:3px;width:22px}
+.bars i{height:4px;background:#ff8c42;border-radius:2px;display:block}
+.bars i:nth-child(1){width:22px}.bars i:nth-child(2){width:15px}.bars i:nth-child(3){width:9px}
+header p{font-size:12px;color:#7a9bc0;margin-top:8px}
+.editor{background:#163a63;border-radius:12px;padding:20px;margin-bottom:24px}
+#title{width:100%;background:transparent;border:0;border-bottom:2px solid #ff8c42;color:#fff;font-family:Georgia,serif;font-size:22px;padding:8px 0;outline:none;margin-bottom:16px}
+.entry{display:flex;gap:10px}
+.entry input{flex:1;background:#0f2b4d;border:1px solid #2b5280;border-radius:8px;padding:11px 14px;color:#fff;font-size:13px;outline:none}
+.entry input:focus{border-color:#ff8c42}
+.entry button{background:#ff8c42;color:#0f2b4d;border:0;padding:11px 20px;border-radius:8px;font-size:12px;font-weight:700;cursor:pointer}
+.list{display:flex;flex-direction:column;gap:10px}
+.row{background:#163a63;border-radius:10px;padding:15px 18px;display:flex;align-items:center;gap:16px;border-left:4px solid #ff8c42;transition:.2s}
+.row:hover{transform:translateX(4px)}
+.row .num{font-family:Georgia,serif;font-size:22px;color:#ff8c42;min-width:32px;font-style:italic}
+.row .txt{flex:1;font-size:14px}
+.row .up,.row .down,.row .del{background:none;border:0;color:#5c83ad;font-size:14px;cursor:pointer;padding:2px 5px}
+.row .up:hover,.row .down:hover{color:#ff8c42}
+.row .del:hover{color:#ff6b6b}
+.row:first-child{border-left-color:#ffd166;background:linear-gradient(90deg,#1d477a,#163a63)}
+.row:first-child .num{color:#ffd166}
+.foot{display:flex;gap:10px;margin-top:26px}
+.foot button{flex:1;background:transparent;border:1px solid #2b5280;color:#8fb0d0;padding:11px;border-radius:8px;font-size:12px;cursor:pointer}
+.foot button:hover{border-color:#ff8c42;color:#ff8c42}
+@media(max-width:500px){.brand{font-size:22px}}
